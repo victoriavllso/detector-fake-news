@@ -2,7 +2,7 @@
 #  Detector de Fake News (em construção 🚧)
 
 Este projeto tem como objetivo o desenvolvimento de um sistema de detecção automática de fake news em português, utilizando **Processamento de Linguagem Natural (PLN)** e  **deep learning**.
-Atualmente, o foco está na construção e treinamento do modelo de classificação.
+Atualmente, o foco está na mudança de arquitetura do sistema, migrando de microserviços para monólito.
 
 Esse projeto tem como objetivos futuros:
 
@@ -12,7 +12,7 @@ Esse projeto tem como objetivos futuros:
 
 ##  Arquitetura
 
-O projeto se beseia na arquitetura de microserviços, a fim de garantir escalabilidade, facilidade de manutenção e modularidade
+Inicialmente, o projeto foi desenvolvido seguindo uma arquitetura de microserviços, escolha motivada pelo interesse em explorar e aprofundar os conhecimentos nesse modelo arquitetural. Entretanto, considerando que se trata de um projeto individual e visando simplificar o desenvolvimento, facilitar a manutenção e reduzir a complexidade operacional, atualmente está sendo efetuada a migração para uma arquitetura monolítica.
 
 ## Modelo de machine learning
 
