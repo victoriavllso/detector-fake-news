@@ -38,7 +38,7 @@ class SecurityConfig {
             .csrf { it.disable() }
             .authorizeHttpRequests { auth ->
                 auth.requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
-                auth.requestMatchers("/api/auth/**", "/predict").permitAll()
+                auth.requestMatchers("/api/auth/**", "/predict", "/error").permitAll()
                 auth.anyRequest().authenticated()
             }
             .httpBasic { it.disable() }

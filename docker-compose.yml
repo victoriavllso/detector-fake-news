@@ -24,6 +24,7 @@ services:
       DB_URL: jdbc:postgresql://postgres:5432/fakenews
       DB_USER: postgres
       DB_PASSWORD: postgres
+      ML_BASE_URL: http://ml-service:5000
 
   ml-service:
     build: ./ml_service
